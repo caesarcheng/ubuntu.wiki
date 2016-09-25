@@ -6,3 +6,4 @@ secondly synchronize time on intenet<br>
     `sudo ntpdate cn.pool.ntp.org`<br>
 and then write this time to hardware<br>
     `sudo hwclock --systohc`<br>
+‘sudo hwclock --localtime --systohc’
